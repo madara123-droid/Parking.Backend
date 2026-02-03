@@ -1,0 +1,35 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\ParkingManagement.Domain\ParkingManagement.Domain.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Folder Include="Common\Interfaces\" />
+    <Folder Include="Features\Authentication\Validators\" />
+    <Folder Include="Features\Authentication\Queries\" />
+    <Folder Include="Features\Parking\Commands\Delete\" />
+    <Folder Include="Features\Parking\Commands\Update\" />
+    <Folder Include="Features\Parking\Validators\" />
+    <Folder Include="Features\Payments\Commands\" />
+    <Folder Include="Features\Payments\Validators\" />
+    <Folder Include="Features\Payments\Queries\" />
+    <Folder Include="Features\Reservations\Validators\" />
+    <Folder Include="Features\Tickets\Validators\" />
+    <Folder Include="Features\Tickets\Queries\" />
+  </ItemGroup>
+
+  <ItemGroup>
+	  <PackageReference Include="AutoMapper.Extensions.Microsoft.DependencyInjection" Version="12.0.1" />
+    <PackageReference Include="FluentValidation" Version="12.1.0" />
+    <PackageReference Include="FluentValidation.DependencyInjectionExtensions" Version="12.1.0" />
+    <PackageReference Include="MediatR" Version="13.1.0" />
+  </ItemGroup>
+
+</Project>
